@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Arithmetic</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav><a href="index.html">Home</a><a href="Math.html">Math</a><a href="Physics.html">Physics</a><a href="Chemistry.html">Chemistry</a></nav>
+    <main>
+      <h1>Arithmetic</h1>
+      <h2>Addition</h2>
+      <p>Addition is one of the most basic operations in arithmetic, as it is essentially getting two numbers together into another number. For example, if you have 1 apple and another 1 apple, you would have 2 apples, which is why 1+1=2. Addition is just an operation that makes it easier to represent things that we have to use words for.</p>
+      <div class="quiz">
+        <p>What is 1+1?</p>
+        <input id="a1" type="number">
+        <button onclick="document.getElementById('r1').textContent = document.getElementById('a1').value == 2 ? 'Correct!' : 'Try again.'">Check</button>
+        <p id="r1"></p>
+        </div>
+         <div class="quiz">
+        <p>What is 1+2?</p>
+        <input id="a2" type="number">
+        <button onclick="document.getElementById('r2').textContent = document.getElementById('a2').value == 3 ? 'Correct!' : 'Try again.'">Check</button>
+        <p id="r2"></p>
+      </div>
+    </main>
+  </body>
+</html>
