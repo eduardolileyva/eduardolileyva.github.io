@@ -12,6 +12,15 @@
   <p>We will teach many different topics in mathematics, including Algebra 1, Geometry, and more.</p>
     <h2>Introduction to Math</h2>
 <p>Math is a universal language and helps us understand the universe in many ways. It is also imperative to know math for science subjects.</p>
+    <h2>Quick check: what is 7 times 8?</h2>
+<input id="ans" type="number">
+<button onclick="check()">Check</button>
+<p id="result"></p>
+<script>
+  function check() {
+    document.getElementById("result").textContent = document.getElementById("ans").value == 56 ? "Correct!" : "Try again.";
+  }
+</script>
 </main>
   </body>
 </html>
