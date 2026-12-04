@@ -5,119 +5,51 @@
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <nav><a href="index.html">Home</a><a href="Math.html">Math</a><a href="Physics.html">Physics</a><a href="Chemistry.html">Chemistry</a></nav>
+    <nav>
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="Math.html">Math ▾</a>
+        <div class="menu">
+          <a href="Math.html">Introduction</a>
+          <a href="Arithmetic.html">Arithmetic</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="Physics.html">Physics ▾</a>
+        <div class="menu"><a href="Physics.html">Introduction</a></div>
+      </div>
+      <div class="dropdown">
+        <a href="Chemistry.html">Chemistry ▾</a>
+        <div class="menu"><a href="Chemistry.html">Introduction</a></div>
+      </div>
+    </nav>
     <main>
       <h1>Arithmetic</h1>
       <h2>Addition</h2>
       <p>Addition is one of the most basic operations in arithmetic, as it is essentially getting two numbers together into another number. + is the symbol for adding two numbers. For example, if you have 1 apple and another 1 apple, you would have 2 apples, which is why 1+1=2. Addition is just an operation that makes it easier to represent things that we have to use words for.</p>
-      <div class="quiz">
-        <p>What is 1+1?</p>
-        <input id="a1" type="number">
-        <button onclick="document.getElementById('r1').textContent = document.getElementById('a1').value == 2 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r1"></p>
-        </div>
-         <div class="quiz">
-        <p>What is 1+2?</p>
-        <input id="a2" type="number">
-        <button onclick="document.getElementById('r2').textContent = document.getElementById('a2').value == 3 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r2"></p>
-            <p>What is 2+2?</p>
-        <input id="a3" type="number">
-        <button onclick="document.getElementById('r3').textContent = document.getElementById('a3').value == 4 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r3"></p>
-           <p id="r4"></p>
-            <p>What is 2+3?</p>
-        <input id="a4" type="number">
-        <button onclick="document.getElementById('r4').textContent = document.getElementById('a4').value == 5 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r4"></p>
-           <p id="r5"></p>
-            <p>What is 3+3?</p>
-        <input id="a5" type="number">
-        <button onclick="document.getElementById('r5').textContent = document.getElementById('a5').value == 6 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r5"></p>
-           <p id="r6"></p>
-            <p>What is 3+4?</p>
-        <input id="a6" type="number">
-        <button onclick="document.getElementById('r6').textContent = document.getElementById('a6').value == 7 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r6"></p>
-        </div>
-      <p id="r7"></p>
-            <p>What is 4+4?</p>
-        <input id="a7" type="number">
-        <button onclick="document.getElementById('r7').textContent = document.getElementById('a7').value == 8 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r7"></p>
-      <p id="r8"></p>
-            <p>What is 4+5?</p>
-        <input id="a8" type="number">
-        <button onclick="document.getElementById('r8').textContent = document.getElementById('a8').value == 9 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r8"></p>
-      <p id="r9"></p>
-            <p>What is 5+5?</p>
-        <input id="a9" type="number">
-        <button onclick="document.getElementById('r9').textContent = document.getElementById('a9').value == 10 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r9"></p>
-      <p id="r10"></p>
-            <p>What is 5+6?</p>
-        <input id="a10" type="number">
-        <button onclick="document.getElementById('r10').textContent = document.getElementById('a10').value == 11 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r10"></p>
-      <p id="r11"></p>
-            <p>What is 6+6?</p>
-        <input id="a11" type="number">
-        <button onclick="document.getElementById('r11').textContent = document.getElementById('a11').value == 12 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r11"></p>
-      <p id="r12"></p>
-            <p>What is 6+7?</p>
-        <input id="a12" type="number">
-        <button onclick="document.getElementById('r12').textContent = document.getElementById('a12').value == 13 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r12"></p>
-      <p id="r13"></p>
-            <p>What is 7+7?</p>
-        <input id="a13" type="number">
-        <button onclick="document.getElementById('r13').textContent = document.getElementById('a13').value == 14 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r13"></p>
-      <p id="r14"></p>7+8?</p>
-        <input id="a14" type="number">
-        <button onclick="document.getElementById('r14').textContent = document.getElementById('a14').value == 15 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r14"></p>
-      <p id="r15"></p>
-            <p>What is 8+8?</p>
-        <input id="a15" type="number">
-        <button onclick="document.getElementById('r15').textContent = document.getElementById('a15').value == 16 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r15"></p>
-      <p id="r16"></p>
-            <p>What is 8+9?</p>
-        <input id="a16" type="number">
-        <button onclick="document.getElementById('r16').textContent = document.getElementById('a16').value == 17 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r16"></p>
-      <p id="r17"></p>
-            <p>What is 9+9?</p>
-        <input id="a17" type="number">
-        <button onclick="document.getElementById('r17').textContent = document.getElementById('a17').value == 18 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r17"></p>
-      <p id="r18"></p>
-            <p>What is 9+10?</p>
-        <input id="a18" type="number">
-        <button onclick="document.getElementById('r18').textContent = document.getElementById('a18').value == 19 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r18"></p>
-      <p id="r19"></p>
-            <p>What is 10+10?</p>
-        <input id="a19" type="number">
-        <button onclick="document.getElementById('r19').textContent = document.getElementById('a19').value == 20 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r19"></p>
-      <p id="r20"></p>
-            <p>What is 10+11?</p>
-        <input id="a20" type="number">
-        <button onclick="document.getElementById('r20').textContent = document.getElementById('a20').value == 21 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r20"></p>
-      <h3>Subtraction</h3>
+      <div id="add"></div>
+      <h2>Subtraction</h2>
       <p>Subtraction means taking a number of objects away from an original number of objects. The subtraction symbol is -. For example, if you take away 1 apple from 1 apple, you have 0 apples left. So, 1-1=0. Another example is if you take away 1 apple from 2 apples, you would have 1 apple left. So, 2-1=1. Another example is if you take away 1 apple from 3 apples, you have 2 apples left. So, 3-1=2.</p>
-         <div class="quiz">
-        <p>What is 1-1?</p>
-        <input id="a21" type="number">
-        <button onclick="document.getElementById('r21').textContent = document.getElementById('a21').value == 0 ? 'Correct!' : 'Try again.'">Check</button>
-        <p id="r21"></p>
-      </div>
+      <div id="sub"></div>
     </main>
+    <script>
+      function quiz(id, list) {
+        const box = document.getElementById(id);
+        list.forEach(([q, a]) => {
+          const d = document.createElement('div');
+          d.className = 'quiz';
+          d.innerHTML = `<p>What is ${q}?</p><input type="number"><button>Check</button><p class="res"></p>`;
+          d.querySelector('button').onclick = () => {
+            d.querySelector('.res').textContent = d.querySelector('input').value == a ? 'Correct!' : 'Try again.';
+          };
+          box.appendChild(d);
+        });
+      }
+      quiz('add', [['1+1', 2], ['1+2', 3], ['2+2', 4], ['2+3', 5], ['3+3', 6], ['3+4', 7], ['4+4', 8],
+        ['4+5', 9], ['5+5', 10], ['5+6', 11], ['6+6', 12], ['6+7', 13], ['7+7', 14], ['7+8', 15],
+        ['8+8', 16], ['8+9', 17], ['9+9', 18], ['9+10', 19], ['10+10', 20], ['10+11', 21]]);
+      quiz('sub', [['1-1', 0]]);
+    </script>
   </body>
+</html>  </body>
 </html>
