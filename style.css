@@ -3,3 +3,10 @@ nav { background: #0b6e6e; padding: 14px 24px; }
 nav a { color: white; margin-right: 20px; text-decoration: none; font-weight: 600; }
 main { max-width: 700px; margin: 32px auto; background: white; padding: 24px 32px; border-radius: 12px; }
 h1 { color: #0b6e6e; }
+nav { display: flex; gap: 20px; }
+nav a { margin-right: 0; }
+.dropdown { position: relative; }
+.menu { display: none; position: absolute; top: 100%; left: 0; background: #0b6e6e; min-width: 160px; border-radius: 0 0 8px 8px; z-index: 10; }
+.menu a { display: block; padding: 10px 16px; }
+.menu a:hover { background: #095858; }
+.dropdown:hover .menu { display: block; }
