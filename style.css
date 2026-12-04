@@ -10,3 +10,6 @@ nav a { margin-right: 0; }
 .menu a { display: block; padding: 10px 16px; }
 .menu a:hover { background: #095858; }
 .dropdown:hover .menu { display: block; }
+nav { align-items: center; flex-wrap: nowrap; }
+nav .dropdown > a, nav > a { display: block; padding: 0; }
+.menu a { padding: 10px 16px; margin: 0; white-space: nowrap; }
