@@ -28,6 +28,9 @@
       <h2>Addition</h2>
       <p>Addition is one of the most basic operations in arithmetic, as it is essentially getting two numbers together into another number. + is the symbol for adding two numbers. For example, if you have 1 apple and another 1 apple, you would have 2 apples, which is why 1+1=2. Addition is just an operation that makes it easier to represent things that we have to use words for.</p>
       <div id="add"></div>
+      <h2>Addition (Carry-Overs)</h2>
+<p>Write your paragraph here.</p>
+<div id="add2"></div>
       <h2>Subtraction</h2>
       <p>Subtraction means taking a number of objects away from an original number of objects. The subtraction symbol is -. For example, if you take away 1 apple from 1 apple, you have 0 apples left. So, 1-1=0. Another example is if you take away 1 apple from 2 apples, you would have 1 apple left. So, 2-1=1. Another example is if you take away 1 apple from 3 apples, you have 2 apples left. So, 3-1=2.</p>
       <div id="sub"></div>
@@ -48,6 +51,8 @@
       const add = [];
 for (let a = 0; a <= 4; a++) for (let b = a; b <= 5; b++) add.push([`${a}+${b}`, a + b]);
 quiz('add', add);
+      quiz('add2', [['7+5', 12], ['8+6', 14], ['9+4', 13], ['9+9', 18], ['15+7', 22], ['26+8', 34],
+  ['38+27', 65], ['45+39', 84], ['57+46', 103], ['68+75', 143], ['99+11', 110], ['124+89', 213]]);
       quiz('sub', [['1-1', 0]]);
     </script>
   </body>
